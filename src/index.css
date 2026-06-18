@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* 
+ * 📱 Mobile Simulated Layout Overrides
+ * This forces standard desktop layout grids/flexboxes to render as single-column mobile views
+ * whenever the user toggles isMobileMode="Mobile App" (which matches a phone container size).
+ */
+.mobile-simulated {
+  /* Forces grid overrides to stack neatly */
+  .md\:grid-cols-2,
+  .md\:grid-cols-3,
+  .md\:grid-cols-4,
+  .lg\:grid-cols-2,
+  .lg\:grid-cols-3,
+  .lg\:grid-cols-4,
+  .sm\:grid-cols-3 {
+    grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+  }
+
+  /* Force col-span overrides to occupy full width */
+  .md\:col-span-2,
+  .md\:col-span-3,
+  .lg\:col-span-2,
+  .lg\:col-span-3 {
+    grid-column: span 1 / span 1 !important;
+  }
+
+  /* Force vertical styling for side-by-side components */
+  .md\:flex-row,
+  .lg\:flex-row {
+    flex-direction: column !important;
+  }
+
+  /* Fluid padding and heights for smaller container screen bounds */
+  .p-6, .md\:p-8, .p-5 {
+    padding: 12px !important;
+  }
+}
+

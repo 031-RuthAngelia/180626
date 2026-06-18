@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PKL Connect Lite</title>
+    <script>
+      // Client-Side Google Drive OAuth Popup Callback Interceptor
+      try {
+        const hashVal = window.location.hash || window.location.search;
+        if (hashVal) {
+          const tokenMatch = hashVal.match(/[#?&]access_token=([^&]+)/);
+          if (tokenMatch && tokenMatch[1]) {
+            const token = tokenMatch[1];
+            if (window.opener) {
+              window.opener.postMessage({ type: 'GOOGLE_DRIVE_AUTH_SUCCESS', accessToken: token }, '*');
+              window.close();
+            }
+          }
+        }
+      } catch (err) {
+        console.error('OAuth callback parsing error:', err);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

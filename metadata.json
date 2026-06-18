@@ -1,0 +1,6 @@
+{
+  "name": "PKL Connect Lite",
+  "description": "Platform modern untuk menghubungkan siswa dengan lowongan PKL/magang dari perusahaan, lengkap dengan lamaran, manajemen status, dan manajemen lowongan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
