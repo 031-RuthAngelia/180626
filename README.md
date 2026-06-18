@@ -1,19 +1,17 @@
-# PKL Connect Lite 💼✨
-**Platform Pencarian & Pengujian Tempat PKL / Magang Sekolah Terpadu**
-
-PKL Connect Lite adalah platform portal modern berbasis React, Vite, dan Tailwind CSS yang dirancang khusus untuk menghubungkan siswa SMK/SMA/Universitas dengan berbagai instansi perusahaan mitra industri. Platform ini mempermudah proses pencarian, pendaftaran, dan pengelolaan Praktek Kerja Lapangan (PKL)/Magang secara digital dan terstruktur.
+# PKL Connect
+**Platform Pencarian & Pengujian Tempat PKL**
 
 ---
 
-## 📌 Detail & Deskripsi Proyek
+## Detail & Deskripsi Proyek
 Proyek ini mengusung pendekatan **Single-Page Application (SPA)** berkinerja tinggi, dilengkapi dengan sistem persistensi data reaktif berbasis `localStorage` browser. Platform ini mendefinisikan sistem multi-peran (*Multi-Role Dashboard*) untuk menghadirkan alur operasional terintegrasi:
 
-1. **Siswa (Student Portal)**: Kemudahan pencarian posisi magang, eksplorasi detail lowongan, pengelolaan profil/CV secara instan, serta integrasi impor data awan.
+1. **Siswa (Student Portal)**: Kemudahan pencarian posisi magang, eksplorasi detail lowongan, pengelolaan profil/CV secara instan, serta integrasi impor data cloud.
 2. **Perusahaan (Mitra Industri)**: Efisiensi rekrutmen mulai dari penerbitan lowongan, pembagian kualifikasi tugas, manajemen seleksi pelamar masuk, hingga ekspor data pelamar langsung ke Google Drive.
 
 ---
 
-## 📂 Struktur Folder Proyek
+##  Struktur Folder Proyek
 Platform dirancang modular guna memastikan skalabilitas tinggi dan kemudahan pemeliharaan kode:
 
 ```text
@@ -41,7 +39,7 @@ Platform dirancang modular guna memastikan skalabilitas tinggi dan kemudahan pem
 
 ---
 
-## 🗺️ Struktur Menu Navigasi Aplikasi Magang
+##  Struktur Menu Navigasi Aplikasi Magang
 
 Berikut adalah cetak biru susunan menu navigasi utama aplikasi magang PKL Connect Lite:
 
@@ -142,7 +140,7 @@ Berikut adalah cetak biru susunan menu navigasi utama aplikasi magang PKL Connec
 
 ---
 
-## 🔄 Alur User Journey Program PKL Connect
+##  Flow User Journey Program PKL Connect
 
 ```text
   [1. Login] ──────────► [2. Check-in] ──────────► [3. Kerjakan Tugas]
@@ -167,25 +165,25 @@ Berikut adalah cetak biru susunan menu navigasi utama aplikasi magang PKL Connec
 
 ---
 
-## 🔑 Kredensial Uji Coba (Akses Demo Instan)
+##  Kredensial Uji Coba (Akses Demo Instan)
 
 Apabila Anda ingin langsung mencoba sistem tanpa mendaftar akun baru terlebih dahulu, gunakan akun seed berikut:
 
-* **Akun Demo Siswa 🎓**
+* **Akun Demo Siswa **
   - **Email**: `ahmad@siswa.com`
   - **Mnemonic Password / Kata Sandi**: `123456`
   - *Karakteristik*: Datang dengan riwayat data awal terdaftar di bidang *Rekayasa Perangkat Lunak*.
 
-* **Akun Demo Perusahaan / Mitra Industri 🏢**
+* **Akun Demo Perusahaan / Mitra Industri **
   - **Email**: `agus@perusahaan.com`
   - **Mnemonic Password / Kata Sandi**: `123456`
   - *Karakteristik*: Bertindak selaku HRD official dari perusahaan *PT Solusi Teknologi Nusantara*.
 
 ---
 
-## 🚀 Panduan & Skenario Demo Penggunaan
+## Panduan & Skenario Demo Penggunaan
 
-### Skenario Alur 1: Sisi Siswa 🎓
+### Skenario Alur 1: Sisi Siswa 
 1. Buka halaman utama aplikasi dan login dengan email siswa: `ahmad@siswa.com` (pass: `123456`).
 2. Masuk ke halaman **Profil Saya** terlebih dahulu:
    - Klik **Unggah File CV (PDF)** atau hubungkan Google Drive untuk melampirkan berkas CV aktif.
@@ -193,7 +191,7 @@ Apabila Anda ingin langsung mencoba sistem tanpa mendaftar akun baru terlebih da
 3. Masuk ke halaman **Cari Lowongan**, temukan posisi yang cocok, klik **Detail Lowongan**, lalu klik tombol **Kirim Lamaran Magang**.
 4. Pantau status lamaran Anda di menu **Lamaran Saya**.
 
-### Skenario Alur 2: Sisi Perusahaan 🏢
+### Skenario Alur 2: Sisi Perusahaan 
 1. Logout kemudian masuk kembali dengan email perusahaan: `agus@perusahaan.com` (pass: `123456`).
 2. Masuk ke halaman **Data Pelamar**, tinjau berkas lamaran siswa secara real-time.
 3. Anda bisa mengeklik berkas CV pemohon untuk memverifikasi kelayakan, lalu klik tombol **Terima** atau **Tolak** secara interaktif.
@@ -201,7 +199,7 @@ Apabila Anda ingin langsung mencoba sistem tanpa mendaftar akun baru terlebih da
 
 ---
 
-## ☁️ Integrasi Google Drive (Google Workspace API)
+## Integrasi Google Drive (Google Workspace API)
 
 Aplikasi ini telah terintegrasi dengan Google Drive / Google Workspace API menggunakan standar autentikasi OAuth 2.0 Implicit Flow yang sepenuhnya berjalan di level klien (client-side) tanpa ketergantungan backend server:
 
@@ -214,13 +212,13 @@ Aplikasi ini telah terintegrasi dengan Google Drive / Google Workspace API mengg
    - Hubungkan Google Drive Anda di halaman **Data Pelamar**.
    - Klik tombol **Ekspor ke Google Drive (.csv)** untuk secara otomatis memformat spreadsheet CSV pelamar masuk masa kini, kemudian mengunggah dan menyimpannya secara otomatis ke akun Google Drive Anda secara instan dari dashboard.
 
-> ⚙️ **Catatan Setelan Kredensial & Demo**:
+ **Catatan Setelan Kredensial & Demo**:
 > - Aplikasi sudah dilengkapi dengan **Google Drive Simulasi / Demo Mode** cerdas yang reaktif jika kunci `VITE_GOOGLE_CLIENT_ID` di berkas `.env` belum dikonfigurasi, sehingga Anda tetap dapat langsung mencoba simulasi penelusuran berkas Google Drive dengan sangat interaktif.
 > - Untuk mengaktifkan integrasi Google Cloud Console asli milik Anda, cukup masukkan kunci Client ID Anda ke dalam variabel `VITE_GOOGLE_CLIENT_ID` di file konfigurasi environment variables (.env).
 
 ---
 
-## 💻 Cara Menjalankan Proyek Secara Lokal
+## Cara Menjalankan Proyek Secara Lokal
 
 Pastikan Anda telah memasang **Node.js** (versi 16 atau yang lebih baru) di perangkat computer Anda.
 
@@ -250,6 +248,4 @@ Hasil akhir kompilasi berkas yang siap dideploy akan tersimpan di dalam folder b
 ---
 
 ## 📝 Catatan Kompatibilitas Hosting PHP
-Struktur folder ini turut melampirkan file `index.php` dan skrip controllers sebagai opsi kompatibilitas ramah ekspor XAMPP/PHP. Namun untuk runtime internal saat ini di AI Studio, **Vite React server diporting secara otomatis**. Segala data perubahan di sistem ini didukung oleh sinkronisasi `localStorage` lokal yang andal dan aman untuk pengujian. 
-
-Selamat menggunakan dan mengembangkan **PKL Connect Lite**! Semoga platform ini dapat menyelaraskan kerja sama antara sekolah vokasi dan dunia industri secara lebih produktif. 🚀
+Struktur folder ini turut melampirkan file `index.php` dan skrip controllers sebagai opsi kompatibilitas ramah ekspor XAMPP/PHP. Namun untuk runtime internal saat ini di AI Studio, **Vite React server diporting secara otomatis**. Segala data perubahan di sistem ini didukung oleh sinkronisasi `localStorage` 
